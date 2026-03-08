@@ -36,8 +36,8 @@ Sistem rekomendasi laptop gaming berbasis **AI Hybrid Search** yang menggabungka
 
 ### 1. Clone Repository
 ```bash
-git clone https://github.com/USERNAME/laptop_recommender.git
-cd laptop_recommender
+git clone https://github.com/afrizalfikrii/gearfinder-ai.git
+cd gearfinder-ai
 ```
 
 ### 2. Jalankan Backend
@@ -113,6 +113,3 @@ laptop_recommender/
 ✅ "Laptop gaming yang bisa untuk content creator juga"
 ```
 
----
-
-*Dibuat untuk tugas Machine Learning — Semester 6*
